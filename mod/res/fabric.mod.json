@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "lt4client",
+  "version": "1.1.1",
+  "name": "06lt4 Client",
+  "description": "Client-Menü mit HUD, Zoom, Sprint und Effekten im 06lt4-Design. Menü: rechte Umschalttaste.",
+  "authors": ["06lt4"],
+  "license": "Alle Rechte vorbehalten (Schriften: OFL, Icons: Lucide ISC)",
+  "environment": "client",
+  "icon": "assets/lt4client/icon.png",
+  "entrypoints": { "client": ["de.lt06.client.ClientMod"] },
+  "mixins": ["lt4client.mixins.json"],
+  "depends": { "fabricloader": ">=0.12.0", "minecraft": ">=1.14 <26.3-" }
+}

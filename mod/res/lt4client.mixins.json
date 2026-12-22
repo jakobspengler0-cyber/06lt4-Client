@@ -1,0 +1,7 @@
+{
+  "required": false,
+  "package": "de.lt06.client.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "client": ["GlfwMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
