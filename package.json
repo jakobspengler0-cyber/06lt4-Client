@@ -1,0 +1,17 @@
+{
+  "name": "06lt4-client",
+  "productName": "06lt4 Client",
+  "version": "2.2.2",
+  "description": "Eigener Minecraft-Client mit Launcher und Mod-Menü",
+  "main": "main.js",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "icons": "node build-icons.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16"
+  },
+  "devDependencies": {}
+}
