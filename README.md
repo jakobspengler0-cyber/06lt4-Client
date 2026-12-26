@@ -1,29 +1,20 @@
-# 06lt4 Client
+<img src="logo.png" alt="" width="80">
 
-Eigener Launcher für Minecraft: Java Edition mit Mod-Menü. Im Spiel öffnest du es mit der rechten Umschalttaste.
+# Larp Client
 
-## Installieren (Windows)
-1. `06lt4-Client-Setup.exe` herunterladen und öffnen.
+Eigener Launcher für Minecraft: Java Edition unter Windows.
+
+- Mehrere Instanzen und Konten gleichzeitig
+- Mods und Modpacks von Modrinth
+- PvP-Menü im Spiel mit Profilen für Schwert, Crystal, Axt und UHC
+- Dunkelmodus und FPS-Boost
+- Aktualisiert sich selbst
+
+## Installieren
+1. [Larp-Client.exe herunterladen](../../releases/latest/download/Larp-Client.exe) und öffnen.
 2. Falls Windows warnt: „Weitere Informationen“, dann „Trotzdem ausführen“.
-3. Mit Microsoft anmelden, Profil erstellen, spielen.
+3. Mit dem eigenen Microsoft-Konto anmelden. Du brauchst Minecraft: Java Edition.
 
-## Aus dem Quellcode starten
-```
-npm install
-npx electron .
-```
-
-## Aufbau
-- `main.js`: Hauptprogramm
-- `lib/`: Anmeldung, Downloads, Loader, Spielstart, Mods, Server-Abfrage
-- `mod/`: das Mod-Menü (Fabric 1.14 bis 26.2), bauen mit `mod/build.sh`
-- `setup.nsi`: Installationsprogramm (NSIS, braucht den gepackten Ordner `06lt4 Client`)
-- `docs/`: Website
-- `ui/`: Oberfläche, Pixelbilder (`art.js`), Farben (`style.css`)
-- Die Microsoft-App-ID steht in `lib/auth.js`
-
-Alle Daten liegen in `%APPDATA%\.06lt4`.
-
-Benutzt: Electron (MIT), adm-zip (MIT), skinview3d (MIT), Lucide Icons (ISC), Schriften Onest, Inter und Outfit (OFL). Mods kommen von Modrinth. Die Hintergrundbilder lädt der Launcher direkt bei Mojang, sie sind nicht enthalten.
+Welche Daten der Client speichert, steht in [PRIVACY.md](PRIVACY.md).
 
 Kein offizielles Minecraft-Produkt. Nicht von Mojang oder Microsoft genehmigt oder mit ihnen verbunden.
